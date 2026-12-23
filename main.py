@@ -14,10 +14,5 @@ def send_emails():
 
 @app.get("/send-email")
 def send_email(background_tasks: BackgroundTasks):
-
-    email = SentEmail(SUBJECT, BODY)
-    email.initiate_email_sending()
-
     background_tasks.add_task(send_emails)
-
-    return { "status": "success", "message": "Email sending process completed"}
+    return { "status": "success", "message": "Email sending process added in background task..."}
