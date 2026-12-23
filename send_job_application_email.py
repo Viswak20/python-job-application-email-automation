@@ -141,6 +141,8 @@ class SentEmail():
             raise
 
     def initiate_email_sending(self):
+        print("hello")
+        return
         company_emails = self.get_company_emails()
 
         if not os.path.isfile(RESUME_PATH):
