@@ -181,6 +181,3 @@ class SentEmail():
 
                 except Exception as error:
                     print(f"FAILED: {company_name} | {recipient} | {error}")
-
-email = SentEmail(SUBJECT,BODY)
-email.initiate_email_sending()
