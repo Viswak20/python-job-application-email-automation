@@ -19,4 +19,11 @@ def send_email(background_tasks: BackgroundTasks):
     SENDER_EMAIL = os.environ["GMAIL_EMAIL"]
     APP_PASSWORD = os.environ["GMAIL_APP_PASSWORD"]
     DATABASE_URL = os.getenv("DATABASE_URL")
-    return { "status": "success", "message": SENDER_EMAIL,APP_PASSWORD,DATABASE_URL}
+    return {
+        "status": "success",
+        "message": {
+            "SENDER_EMAIL": SENDER_EMAIL,
+            "APP_PASSWORD": APP_PASSWORD,
+            "DATABASE_URL": DATABASE_URL
+        }
+    }
