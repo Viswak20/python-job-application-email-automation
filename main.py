@@ -9,7 +9,7 @@ def home():
     return {"message": "Naukri Pro Max is running!"}
 
 
-@app.post("/send-email")
+@app.get("/send-email")
 def send_email():
 
     email = SentEmail(SUBJECT, BODY)
